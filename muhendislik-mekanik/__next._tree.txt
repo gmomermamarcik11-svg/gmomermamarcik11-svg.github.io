@@ -1,4 +1,4 @@
-:HL["/_next/static/chunks/3lnv8wxowxdd8.css","style"]
+:HL["/_next/static/chunks/1ehah8nuk-1wh.css","style"]
 :HL["/_next/static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/77814b00d5ca94a4-s.p.21jp631_3pja2.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/7bfd983a9b1ef07a-s.p.1invpuxep94a8.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
@@ -7,4 +7,4 @@
 :HL["/_next/static/media/fa6bdb09c8ba91f3-s.p.1fla-72hrjx0t.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":{"n":"alan","t":"d","k":"muhendislik-mekanik","s":["hakkimda"]},"h":131168,"c":"$Q2"}]]
-0:{"b":"2Zt3_AwKvd1-ItwIPpRDl","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"x5WPWn-1Ss6AfqkXSTxcA","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
