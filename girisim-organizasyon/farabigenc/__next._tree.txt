@@ -1,0 +1,11 @@
+:HL["/_next/static/chunks/3lnv8wxowxdd8.css","style"]
+:HL["/_next/static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/77814b00d5ca94a4-s.p.21jp631_3pja2.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/7bfd983a9b1ef07a-s.p.1invpuxep94a8.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/cbd2bd03d606237e-s.p.0-o8dzsl2q-zg.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/dbe82878f48f72c2-s.p.1cpb3qs0xyh7s.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/fa6bdb09c8ba91f3-s.p.1fla-72hrjx0t.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"is","t":"d","k":"farabigenc","s":[]},"h":131168,"c":"$Q3"}]]
+1:[["children",{"s":{"n":"alan","t":"d","k":"girisim-organizasyon","s":["hakkimda"]},"h":393312,"c":"$Q2"}]]
+0:{"b":"2Zt3_AwKvd1-ItwIPpRDl","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
