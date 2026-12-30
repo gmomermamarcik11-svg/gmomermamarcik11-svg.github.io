@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://gmomermamarcik11-svg.github.io/sitemap.xml
