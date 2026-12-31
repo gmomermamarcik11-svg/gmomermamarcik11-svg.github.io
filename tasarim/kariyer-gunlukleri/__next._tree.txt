@@ -1,13 +1,9 @@
-:HL["/_next/static/chunks/0a6q91_9boiie.css","style"]
+:HL["/_next/static/chunks/2snq-sh2c9bod.css","style"]
 :HL["/_next/static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/77814b00d5ca94a4-s.p.21jp631_3pja2.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/7bfd983a9b1ef07a-s.p.1invpuxep94a8.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-:HL["/_next/static/media/a180f7dc2e9f5b7d-s.p.1ewykk74tw0il.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-:HL["/_next/static/media/cbd2bd03d606237e-s.p.0-o8dzsl2q-zg.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/dbe82878f48f72c2-s.p.1cpb3qs0xyh7s.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-:HL["/_next/static/media/fa1e84d8b4098af5-s.p.1_k7aq_c5drf2.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-:HL["/_next/static/media/fa6bdb09c8ba91f3-s.p.1fla-72hrjx0t.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"is","t":"d","k":"kariyer-gunlukleri","s":[]},"h":131168,"c":"$Q3"}]]
 1:[["children",{"s":{"n":"alan","t":"d","k":"tasarim","s":["hakkimda"]},"h":393312,"c":"$Q2"}]]
-0:{"b":"WzkrTAIJCbDZTw6SD-pD5","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"mVGky96-4ZYF00scNbH-w","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
