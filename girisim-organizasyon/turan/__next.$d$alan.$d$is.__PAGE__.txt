@@ -1,0 +1,52 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/38jcq9j1o07p6.js"
+3:"/_next/static/chunks/0npipm_9_9za1.js"
+4:I[14963,["$2","$3"],"default"]
+5:I[79724,["$2","$3"],"default"]
+6:I[36852,["$2","$3"],"default"]
+7:I[39756,["$2","$3"],"default"]
+8:"/_next/static/chunks/2mpr-3dm-yosn.js"
+9:I[58298,["$2","$3","$8"],"default"]
+a:I[37457,["$2","$3"],"default"]
+b:"/_next/static/chunks/0j9_8ulkjxfqq.js"
+c:I[22016,["$2","$3","$b"],""]
+15:"$Sreact.view_transition"
+16:I[5500,["$2","$3","$b"],"Image"]
+1e:"ViewportBoundary"
+1f:I[97367,["$2","$3"],"$1e"]
+20:"MetadataBoundary"
+21:I[97367,["$2","$3"],"$20"]
+22:"$Sreact.suspense"
+:HL["/_next/static/chunks/3xudvp_7usfqe.css","style"]
+e:X
+11:X
+11:C
+14:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","article",null,{"className":"inner detail","style":{"--stone":"#1a78ee","--glow":"#9fe0ff","--mid":"#0f54c4","--deep":"#060c24"},"children":["$","div",null,{"className":"inner-body","children":[["$","section",null,{"id":"turan","className":"project","children":[["$","div",null,{"className":"showcase","children":[["$","$15",null,{"name":"is-turan","share":"morph","default":"none","children":["$","figure",null,{"data-whole":true,"children":[["$","$L16",null,{"src":"/img/isler/turan-ucak.webp","alt":"Ömer, elinde kırmızı beyaz bir model uçakla","width":1200,"height":1200,"sizes":"(max-width: 800px) 100vw, 60vw","style":{"--ratio":1}}],"$undefined"]}]}],["$","div",null,{"className":"showcase-text","children":[["$","h1",null,{"className":"showcase-title","children":"TURAN"}],["$","p",null,{"className":"showcase-lead","children":"9. sınıfta iki arkadaşımla kurduğum, bugün kalabalık bir aileye dönüşen lise havacılık kulübü."}],[["$","div","Rolüm",{"children":[["$","h2",null,{"className":"showcase-part","children":"Rolüm"}],["$","p",null,{"children":"Kurucularındanım, takım kaptanıyım."}]]}],["$","div","Problem",{"children":[["$","h2",null,{"className":"showcase-part","children":"Problem"}],["$","p",null,{"children":"Uçak yapmak istiyorduk ama ne malzememiz ne de bize yol gösterecek biri vardı."}]]}],"$L17","$L18"],"$L19","$undefined"]}]]}],null]}],"$L1a"]}]}],["$L1b"],"$L1c"]}],"p":"$@1d","v":null,"s":"$e"}}]]
+12:[["children",{"s":{"n":"is","t":"d","k":"turan","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","template":["$","$La",null,{}]}]]}],"p":"$@13","v":"$11","s":"$e"},"c":"$Q14"}]]
+f:[["children",{"s":{"n":"alan","t":"d","k":"girisim-organizasyon","s":["hakkimda"]},"h":393312,"d":{"r":["$","$1","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","template":["$","$La",null,{}]}]]}],"p":"$@10","v":"$11","s":"$e"},"c":"$Q12"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3xudvp_7usfqe.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/38jcq9j1o07p6.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/0npipm_9_9za1.js","async":true}]],["$","html",null,{"lang":"tr","suppressHydrationWarning":true,"data-scroll-behavior":"smooth","className":"_3r6zXa_variable lAsZDW_variable","children":[["$","head",null,{"children":[["$","meta",null,{"httpEquiv":"Content-Security-Policy","content":"default-src 'self'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' data: blob:; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'"}],["$","meta",null,{"name":"referrer","content":"strict-origin-when-cross-origin"}]]}],["$","body",null,{"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"try{var d=document.documentElement;if(location.pathname===\"/\"&&!sessionStorage.getItem(\"intro\")&&!matchMedia(\"(prefers-reduced-motion: reduce)\").matches){d.dataset.intro=\"on\";setTimeout(function(){if(!d.dataset.universe)delete d.dataset.intro},15000)}}catch(e){}"}}],["$","a",null,{"className":"skip","href":"#icerik","children":"İçeriğe geç"}],["$","$L4",null,{}],["$","$L5",null,{}],["$","$L6",null,{}],["$","main",null,{"id":"icerik","tabIndex":-1,"children":["$","$L7",null,{"parallelRouterKey":"children","error":"$9","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/_next/static/chunks/2mpr-3dm-yosn.js","async":true}]],"template":["$","$La",null,{}],"notFound":[["$","article",null,{"className":"inner","children":["$","header",null,{"className":"inner-hero","children":["$","div",null,{"className":"enter","children":[["$","h1",null,{"className":"line","children":["$","span",null,{"children":"Burada bir şey yok"}]}],["$","p",null,{"className":"lead","children":"Aradığın sayfa taşınmış ya da hiç var olmamış olabilir."}],["$","ul",null,{"className":"jump","children":[["$","li",null,{"children":["$","$Lc",null,{"href":"/","children":"Galaksiye dön"}]}],[["$","li","yazilim-yapay-zeka",{"children":["$","$Lc",null,{"href":"/yazilim-yapay-zeka","children":"Yazılım ve yapay zekâ"}]}],["$","li","tasarim",{"children":["$","$Lc",null,{"href":"/tasarim","children":"2D ve 3D tasarım"}]}],["$","li","yetkinlikler",{"children":["$","$Lc",null,{"href":"/yetkinlikler","children":"Yetkinlikler"}]}],["$","li","basarilar",{"children":["$","$Lc",null,{"href":"/basarilar","children":"Yarışmalar ve başarılar"}]}],["$","li","girisim-organizasyon",{"children":["$","$Lc",null,{"href":"/girisim-organizasyon","children":"Projeler, girişimcilik ve organizasyonlar"}]}],["$","li","makaleler",{"children":["$","$Lc",null,{"href":"/makaleler","children":"Makaleler ve düşünceler"}]}]]]}]]}]}]}],[]]}]}]]}]]}]]}],"p":"$@d","v":null,"s":"$e"},"c":"$Qf"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#050817"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"TURAN | Ömer Mamarcık"}],["$","meta","1",{"name":"description","content":"9. sınıfta iki arkadaşımla kurduğum, bugün kalabalık bir aileye dönüşen lise havacılık kulübü."}],["$","link","2",{"rel":"canonical","href":"https://gmomermamarcik11-svg.github.io/girisim-organizasyon/turan"}],["$","meta","3",{"property":"og:title","content":"TURAN | Ömer Mamarcık"}],["$","meta","4",{"property":"og:description","content":"9. sınıfta iki arkadaşımla kurduğum, bugün kalabalık bir aileye dönüşen lise havacılık kulübü."}],["$","meta","5",{"property":"og:url","content":"https://gmomermamarcik11-svg.github.io/girisim-organizasyon/turan"}],["$","meta","6",{"property":"og:site_name","content":"Ömer Mamarcık"}],["$","meta","7",{"property":"og:locale","content":"tr_TR"}],["$","meta","8",{"property":"og:image","content":"https://gmomermamarcik11-svg.github.io/img/paylasim.jpg"}],["$","meta","9",{"property":"og:image:width","content":"1200"}],["$","meta","10",{"property":"og:image:height","content":"630"}],["$","meta","11",{"property":"og:image:alt","content":"Ömer Mamarcık, portfolyo"}],"$L23","$L24","$L25","$L26","$L27","$L28","$L29"]}]}],null]}],"$L2a"]}],"p":"$@2b","v":null,"s":"$e"}},"u":"$@2c","b":"j7PKxSGzpM0YXgPfkR8Vj"}
+2d:I[97367,["$2","$3"],"OutletBoundary"]
+2f:I[27201,["$2","$3"],"IconMark"]
+17:["$","div","Süreç",{"children":[["$","h2",null,{"className":"showcase-part","children":"Süreç"}],["$","p",null,{"children":"Kasadan ve tahtadan başladık. Uçmayı öğrendikçe gövdelerimizi kendimiz çizdik, sonra 3D yazıcıda bastık."}]]}]
+18:["$","div","Sonuç",{"children":[["$","h2",null,{"className":"showcase-part","children":"Sonuç"}],["$","p",null,{"children":"TEKNOFEST'e takım olarak girdik. Kulübün sloganı hâlâ aynı: Göğe kanat, zafer milletedir."}]]}]
+19:["$","dl",null,{"className":"facts","children":[["$","div","Başlangıç",{"children":[["$","dt",null,{"children":"Başlangıç"}],["$","dd",null,{"children":"3 arkadaş"}]]}],["$","div","İlk gövde",{"children":[["$","dt",null,{"children":"İlk gövde"}],["$","dd",null,{"children":"Kasa ve tahta"}]]}],["$","div","Sonra",{"children":[["$","dt",null,{"children":"Sonra"}],["$","dd",null,{"children":"3D baskı"}]]}]]}]
+1a:["$","nav",null,{"className":"next-stone","aria-label":"Sıradaki iş","children":["$","$Lc",null,{"href":"/girisim-organizasyon/lagari","children":[["$","span",null,{"children":"Sıradaki iş"}],["$","strong",null,{"children":"Lagari"}]]}]}]
+1b:["$","script","script-0",{"src":"/_next/static/chunks/0j9_8ulkjxfqq.js","async":true}]
+1c:["$","$L2d",null,{"children":["$","$22",null,{"name":"Next.MetadataOutlet","children":"$@2e"}]}]
+23:["$","meta","12",{"property":"og:type","content":"website"}]
+24:["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}]
+25:["$","meta","14",{"name":"twitter:title","content":"TURAN | Ömer Mamarcık"}]
+26:["$","meta","15",{"name":"twitter:description","content":"9. sınıfta iki arkadaşımla kurduğum, bugün kalabalık bir aileye dönüşen lise havacılık kulübü."}]
+27:["$","meta","16",{"name":"twitter:image","content":"https://gmomermamarcik11-svg.github.io/img/paylasim.jpg"}]
+28:["$","link","17",{"rel":"icon","href":"/icon.svg?icon.1g5bt4z7bzc04.svg","sizes":"any","type":"image/svg+xml"}]
+29:["$","$L2f","18",{}]
+2a:["$","meta",null,{"name":"next-size-adjust","content":""}]
+e:300
+2e:null
+2c:true
+e:C
+13:"$undefined"
+10:"$undefined"
+d:"$undefined"
+2b:"$undefined"
+1d:"$undefined"
